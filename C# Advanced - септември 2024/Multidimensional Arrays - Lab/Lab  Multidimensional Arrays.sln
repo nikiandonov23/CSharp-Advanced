@@ -1,0 +1,73 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.10.35013.160
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "01 Sum Matrix Elements", "01 Sum Matrix Elements\01 Sum Matrix Elements.csproj", "{A86A6755-2ECB-4AD6-9B96-9E5BCBC6BDBB}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "demo", "demo\demo.csproj", "{1515F7A0-0B54-42C1-9C19-70ED1A6AB91A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "02. Sum Matrix Columns", "02. Sum Matrix Columns\02. Sum Matrix Columns.csproj", "{FAE1FCF3-BF90-4A87-9F53-13970D1FB03A}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "03. Primary Diagonal", "03. Primary Diagonal\03. Primary Diagonal.csproj", "{F1B6D7FA-D76D-41D2-A1F8-239D9B3CEC15}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "04. Symbol in Matrix", "04. Symbol in Matrix\04. Symbol in Matrix.csproj", "{9365C88E-C2DD-4C56-8694-36E558F5A452}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "05. Square with Maximum Sum Print with MATRIX", "05. Square with Maximum Sum\05. Square with Maximum Sum Print with MATRIX.csproj", "{49ECE953-7F0B-4DC8-95C6-C5BDBA324D53}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "05. Square with Maximum Sum Print with ARRAY", "05. Square with Maximum Sum Print with ARRAY\05. Square with Maximum Sum Print with ARRAY.csproj", "{C46E9CE2-1E01-40FE-B144-21F093B424A7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "06. Jagged-Array Modification", "06. Jagged-Array Modification\06. Jagged-Array Modification.csproj", "{BC0D3368-0EA3-4A7D-A28E-B2F872CE8FB8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "7. Pascal Triangle", "7. Pascal Triangle\7. Pascal Triangle.csproj", "{C5333AA4-3501-4891-95CB-7EEC9C4BE4A4}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{A86A6755-2ECB-4AD6-9B96-9E5BCBC6BDBB}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{A86A6755-2ECB-4AD6-9B96-9E5BCBC6BDBB}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{A86A6755-2ECB-4AD6-9B96-9E5BCBC6BDBB}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{A86A6755-2ECB-4AD6-9B96-9E5BCBC6BDBB}.Release|Any CPU.Build.0 = Release|Any CPU
+		{1515F7A0-0B54-42C1-9C19-70ED1A6AB91A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{1515F7A0-0B54-42C1-9C19-70ED1A6AB91A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{1515F7A0-0B54-42C1-9C19-70ED1A6AB91A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{1515F7A0-0B54-42C1-9C19-70ED1A6AB91A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{FAE1FCF3-BF90-4A87-9F53-13970D1FB03A}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{FAE1FCF3-BF90-4A87-9F53-13970D1FB03A}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{FAE1FCF3-BF90-4A87-9F53-13970D1FB03A}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{FAE1FCF3-BF90-4A87-9F53-13970D1FB03A}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F1B6D7FA-D76D-41D2-A1F8-239D9B3CEC15}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F1B6D7FA-D76D-41D2-A1F8-239D9B3CEC15}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F1B6D7FA-D76D-41D2-A1F8-239D9B3CEC15}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F1B6D7FA-D76D-41D2-A1F8-239D9B3CEC15}.Release|Any CPU.Build.0 = Release|Any CPU
+		{9365C88E-C2DD-4C56-8694-36E558F5A452}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{9365C88E-C2DD-4C56-8694-36E558F5A452}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{9365C88E-C2DD-4C56-8694-36E558F5A452}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{9365C88E-C2DD-4C56-8694-36E558F5A452}.Release|Any CPU.Build.0 = Release|Any CPU
+		{49ECE953-7F0B-4DC8-95C6-C5BDBA324D53}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{49ECE953-7F0B-4DC8-95C6-C5BDBA324D53}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{49ECE953-7F0B-4DC8-95C6-C5BDBA324D53}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{49ECE953-7F0B-4DC8-95C6-C5BDBA324D53}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C46E9CE2-1E01-40FE-B144-21F093B424A7}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C46E9CE2-1E01-40FE-B144-21F093B424A7}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C46E9CE2-1E01-40FE-B144-21F093B424A7}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C46E9CE2-1E01-40FE-B144-21F093B424A7}.Release|Any CPU.Build.0 = Release|Any CPU
+		{BC0D3368-0EA3-4A7D-A28E-B2F872CE8FB8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{BC0D3368-0EA3-4A7D-A28E-B2F872CE8FB8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{BC0D3368-0EA3-4A7D-A28E-B2F872CE8FB8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{BC0D3368-0EA3-4A7D-A28E-B2F872CE8FB8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C5333AA4-3501-4891-95CB-7EEC9C4BE4A4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C5333AA4-3501-4891-95CB-7EEC9C4BE4A4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C5333AA4-3501-4891-95CB-7EEC9C4BE4A4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C5333AA4-3501-4891-95CB-7EEC9C4BE4A4}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {EFDA77AD-415F-43DE-80EF-768759BEE37F}
+	EndGlobalSection
+EndGlobal
